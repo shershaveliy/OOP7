@@ -1,0 +1,4 @@
+/workspaces/cpp/OOP7/build/CMakeFiles/main.dir
+/workspaces/cpp/OOP7/build/CMakeFiles/test.dir
+/workspaces/cpp/OOP7/build/CMakeFiles/edit_cache.dir
+/workspaces/cpp/OOP7/build/CMakeFiles/rebuild_cache.dir

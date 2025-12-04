@@ -1,0 +1,1 @@
+/usr/local/bin/c++ CMakeFiles/main.dir/src/npc.cpp.o CMakeFiles/main.dir/src/orc.cpp.o CMakeFiles/main.dir/src/outlaw.cpp.o CMakeFiles/main.dir/src/werewolf.cpp.o CMakeFiles/main.dir/main.cpp.o -o main 
